@@ -1,3 +1,4 @@
+
 /* =========================================================
    ESTILOS PRINCIPAIS
    ========================================================= */
@@ -525,33 +526,13 @@ select {
   transform: translateY(-3px);
 }
 
-.chart i:nth-child(1) {
-  height: 38%;
-}
-
-.chart i:nth-child(2) {
-  height: 48%;
-}
-
-.chart i:nth-child(3) {
-  height: 43%;
-}
-
-.chart i:nth-child(4) {
-  height: 66%;
-}
-
-.chart i:nth-child(5) {
-  height: 58%;
-}
-
-.chart i:nth-child(6) {
-  height: 78%;
-}
-
-.chart i:nth-child(7) {
-  height: 92%;
-}
+.chart i:nth-child(1) { height: 38%; }
+.chart i:nth-child(2) { height: 48%; }
+.chart i:nth-child(3) { height: 43%; }
+.chart i:nth-child(4) { height: 66%; }
+.chart i:nth-child(5) { height: 58%; }
+.chart i:nth-child(6) { height: 78%; }
+.chart i:nth-child(7) { height: 92%; }
 
 .dashboard-footer {
   display: flex;
@@ -720,7 +701,9 @@ section {
 .services-grid {
   display: grid;
 
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  align-items: stretch;
 
   gap: 18px;
 }
@@ -736,6 +719,7 @@ section {
 
   display: flex;
   flex-direction: column;
+
   height: 100%;
 
   transition:
@@ -743,6 +727,7 @@ section {
     box-shadow 0.25s ease,
     border-color 0.25s ease;
 }
+
 .service-card:hover {
   transform: translateY(-5px);
 
@@ -791,12 +776,12 @@ section {
    BOTÃO DOS SERVIÇOS
    ========================================================= */
 
-margin-top: 24px;
+.service-card .btn {
   width: 100%;
 
   min-height: 46px;
 
-  margin-top: 24px;
+  margin-top: auto !important;
 
   color: var(--primary);
 
@@ -1081,13 +1066,6 @@ margin-top: 24px;
   background: var(--light);
 }
 
-
-/*
-   5 planos:
-   3 na primeira linha
-   2 centralizados na segunda linha
-*/
-
 .plans-grid {
   display: grid;
 
@@ -1131,17 +1109,9 @@ margin-top: 24px;
    POSIÇÃO DOS PLANOS
    ========================================================= */
 
-.plan:nth-child(1) {
-  order: 1;
-}
-
-.plan:nth-child(2) {
-  order: 2;
-}
-
-.plan:nth-child(3) {
-  order: 3;
-}
+.plan:nth-child(1) { order: 1; }
+.plan:nth-child(2) { order: 2; }
+.plan:nth-child(3) { order: 3; }
 
 .plan:nth-child(4) {
   order: 4;
@@ -2235,10 +2205,6 @@ margin-top: 24px;
     grid-template-columns: 1fr;
   }
 
-  margin-top: 24px;
-    min-height: 48px;
-  }
-
   .about-box {
     min-height: 260px;
 
@@ -2410,10 +2376,9 @@ margin-top: 24px;
   }
 }
 
+
 /* =========================================================
    JHE TECNOLOGIA - ADIÇÕES AO estilos.css
-   Cole no FINAL do estilos.css.
-   Mantém cores e fontes da marca.
    ========================================================= */
 
 
@@ -2652,7 +2617,6 @@ summary:focus-visible {
 
 /* ---------- Robustez ---------- */
 
-/* Sem JavaScript, o conteúdo não pode ficar invisível */
 @media (scripting: none) {
 
   .reveal {
@@ -2672,4 +2636,3 @@ summary:focus-visible {
     grid-template-columns: 1fr;
   }
 }
-
