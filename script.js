@@ -174,7 +174,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 try {
                     window.gtag("event", "conversion", {
-                        send_to: "AW-17945711429/nFK4CLqxq-scEMWml-1C",
+                        send_to: "AW-17945711429/vTBHCKqH68gdEMWml-1C",
                         value: 1.0,
                         currency: "BRL"
                     });
@@ -215,7 +215,7 @@ document.addEventListener("DOMContentLoaded", function () {
             try {
 
                 window.gtag("event", "conversion", {
-                    send_to: "AW-17945711429/nFK4CLqxq-scEMWml-1C",
+                    send_to: "AW-17945711429/vTBHCKqH68gdEMWml-1C",
                     value: 1.0,
                     currency: "BRL",
                     event_callback: navigateToWhatsApp,
